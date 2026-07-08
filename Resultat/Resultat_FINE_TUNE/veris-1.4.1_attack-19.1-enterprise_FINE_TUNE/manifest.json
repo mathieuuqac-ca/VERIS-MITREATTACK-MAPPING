@@ -1,0 +1,57 @@
+{
+  "method": "FINE_TUNE",
+  "reference": "veris-1.4.1_attack-19.1-enterprise",
+  "result_dir": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE",
+  "solution_dir": "Solution\\Solution_FINE_TUNE",
+  "files": [
+    {
+      "scope": "action.hacking",
+      "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\action.hacking.json",
+      "solution_file": "Solution\\Solution_FINE_TUNE\\action.hacking.json",
+      "entries": 106,
+      "mapped_entries": 105
+    },
+    {
+      "scope": "action.malware",
+      "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\action.malware.json",
+      "solution_file": "Solution\\Solution_FINE_TUNE\\action.malware.json",
+      "entries": 100,
+      "mapped_entries": 100
+    },
+    {
+      "scope": "attribute.integrity",
+      "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\attribute.integrity.json",
+      "solution_file": "Solution\\Solution_FINE_TUNE\\attribute.integrity.json",
+      "entries": 24,
+      "mapped_entries": 24
+    },
+    {
+      "scope": "attribute.confidentiality",
+      "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\attribute.confidentiality.json",
+      "solution_file": "Solution\\Solution_FINE_TUNE\\attribute.confidentiality.json",
+      "entries": 3,
+      "mapped_entries": 3
+    },
+    {
+      "scope": "attribute.availability",
+      "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\attribute.availability.json",
+      "solution_file": "Solution\\Solution_FINE_TUNE\\attribute.availability.json",
+      "entries": 10,
+      "mapped_entries": 10
+    },
+    {
+      "scope": "action.social",
+      "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\action.social.json",
+      "solution_file": "Solution\\Solution_FINE_TUNE\\action.social.json",
+      "entries": 32,
+      "mapped_entries": 30
+    },
+    {
+      "scope": "value_chain.development",
+      "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\value_chain.development.json",
+      "solution_file": "Solution\\Solution_FINE_TUNE\\value_chain.development.json",
+      "entries": 0,
+      "mapped_entries": 0
+    }
+  ]
+}

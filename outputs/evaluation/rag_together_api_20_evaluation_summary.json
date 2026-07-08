@@ -1,0 +1,19 @@
+{
+  "experiment_name": "rag_together_api_20",
+  "num_cases": 19,
+  "exact_match_count": 9,
+  "exact_match_rate": 0.4737,
+  "micro": {
+    "tp": 2,
+    "fp": 12,
+    "fn": 5,
+    "precision": 0.1429,
+    "recall": 0.2857,
+    "f1": 0.1905
+  },
+  "macro_by_technique": {
+    "precision": 0.1429,
+    "recall": 0.0857,
+    "f1": 0.0952
+  }
+}

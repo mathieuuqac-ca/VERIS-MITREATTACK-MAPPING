@@ -1,0 +1,24 @@
+# Environnement local
+.ven/
+.vscode/
+
+# Données brutes et modèles locaux
+data/raw/
+models/
+
+# Outputs intermédiaires non essentiels
+outputs/experiments/
+outputs/rag/
+outputs/training_runs/
+outputs/retrieved_examples_summary.csv
+outputs/training_environment_report.json
+
+# Anciennes évaluations de test / mock
+outputs/evaluation/hf_finetuned_t*
+outputs/evaluation/hf_mock*
+outputs/evaluation/rag_mock*
+outputs/evaluation/rag_together_api_evaluation*
+outputs/evaluation/rag_together_api_per*
+outputs/evaluation/zero_shot_mock*
+outputs/evaluation/zero_shot_together_api_evaluation*
+outputs/evaluation/zero_shot_together_api_per*

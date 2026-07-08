@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "veris_version": "1.4.1",
+    "mitre_attack_version": "19.1",
+    "scope": "value_chain.development",
+    "reference": "veris-1.4.1_attack-19.1-enterprise",
+    "method": "RAG",
+    "description": "LLM + récupération de contexte MITRE ATT&CK avant génération.",
+    "source_prediction_file": "outputs\\rag\\rag_predictions_api_20.jsonl"
+  },
+  "veris_to_mitre": []
+}

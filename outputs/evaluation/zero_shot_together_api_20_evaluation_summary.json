@@ -1,0 +1,19 @@
+{
+  "experiment_name": "zero_shot_together_api_20",
+  "num_cases": 19,
+  "exact_match_count": 5,
+  "exact_match_rate": 0.2632,
+  "micro": {
+    "tp": 6,
+    "fp": 18,
+    "fn": 1,
+    "precision": 0.25,
+    "recall": 0.8571,
+    "f1": 0.3871
+  },
+  "macro_by_technique": {
+    "precision": 0.1429,
+    "recall": 0.1429,
+    "f1": 0.1429
+  }
+}

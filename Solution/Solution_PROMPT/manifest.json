@@ -1,0 +1,57 @@
+{
+  "method": "PROMPT",
+  "reference": "veris-1.4.1_attack-19.1-enterprise",
+  "result_dir": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT",
+  "solution_dir": "Solution\\Solution_PROMPT",
+  "files": [
+    {
+      "scope": "action.hacking",
+      "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\action.hacking.json",
+      "solution_file": "Solution\\Solution_PROMPT\\action.hacking.json",
+      "entries": 106,
+      "mapped_entries": 6
+    },
+    {
+      "scope": "action.malware",
+      "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\action.malware.json",
+      "solution_file": "Solution\\Solution_PROMPT\\action.malware.json",
+      "entries": 100,
+      "mapped_entries": 5
+    },
+    {
+      "scope": "attribute.integrity",
+      "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\attribute.integrity.json",
+      "solution_file": "Solution\\Solution_PROMPT\\attribute.integrity.json",
+      "entries": 24,
+      "mapped_entries": 2
+    },
+    {
+      "scope": "attribute.confidentiality",
+      "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\attribute.confidentiality.json",
+      "solution_file": "Solution\\Solution_PROMPT\\attribute.confidentiality.json",
+      "entries": 3,
+      "mapped_entries": 0
+    },
+    {
+      "scope": "attribute.availability",
+      "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\attribute.availability.json",
+      "solution_file": "Solution\\Solution_PROMPT\\attribute.availability.json",
+      "entries": 10,
+      "mapped_entries": 1
+    },
+    {
+      "scope": "action.social",
+      "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\action.social.json",
+      "solution_file": "Solution\\Solution_PROMPT\\action.social.json",
+      "entries": 32,
+      "mapped_entries": 2
+    },
+    {
+      "scope": "value_chain.development",
+      "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\value_chain.development.json",
+      "solution_file": "Solution\\Solution_PROMPT\\value_chain.development.json",
+      "entries": 0,
+      "mapped_entries": 0
+    }
+  ]
+}

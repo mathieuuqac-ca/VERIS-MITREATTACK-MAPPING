@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "veris_version": "1.4.1",
+    "mitre_attack_version": "19.1",
+    "scope": "value_chain.development",
+    "reference": "veris-1.4.1_attack-19.1-enterprise",
+    "method": "FINE_TUNE",
+    "description": "Modèle local entraîné sur les mappings VERIS -> ATT&CK officiels.",
+    "source_prediction_file": "outputs\\finetune_trained_predictions.jsonl"
+  },
+  "veris_to_mitre": []
+}

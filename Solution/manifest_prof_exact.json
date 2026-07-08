@@ -1,0 +1,197 @@
+{
+  "project": "Mapping automatique VERIS -> MITRE ATT&CK",
+  "reference": "veris-1.4.1_attack-19.1-enterprise",
+  "veris_version": "1.4.1",
+  "mitre_attack_version": "19.1",
+  "scopes": [
+    "action.hacking",
+    "action.malware",
+    "attribute.integrity",
+    "attribute.confidentiality",
+    "attribute.availability",
+    "action.social",
+    "value_chain.development"
+  ],
+  "methods": [
+    "PROMPT",
+    "RAG",
+    "FINE_TUNE"
+  ],
+  "manifests": [
+    {
+      "method": "PROMPT",
+      "reference": "veris-1.4.1_attack-19.1-enterprise",
+      "result_dir": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT",
+      "solution_dir": "Solution\\Solution_PROMPT",
+      "files": [
+        {
+          "scope": "action.hacking",
+          "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\action.hacking.json",
+          "solution_file": "Solution\\Solution_PROMPT\\action.hacking.json",
+          "entries": 106,
+          "mapped_entries": 6
+        },
+        {
+          "scope": "action.malware",
+          "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\action.malware.json",
+          "solution_file": "Solution\\Solution_PROMPT\\action.malware.json",
+          "entries": 100,
+          "mapped_entries": 5
+        },
+        {
+          "scope": "attribute.integrity",
+          "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\attribute.integrity.json",
+          "solution_file": "Solution\\Solution_PROMPT\\attribute.integrity.json",
+          "entries": 24,
+          "mapped_entries": 2
+        },
+        {
+          "scope": "attribute.confidentiality",
+          "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\attribute.confidentiality.json",
+          "solution_file": "Solution\\Solution_PROMPT\\attribute.confidentiality.json",
+          "entries": 3,
+          "mapped_entries": 0
+        },
+        {
+          "scope": "attribute.availability",
+          "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\attribute.availability.json",
+          "solution_file": "Solution\\Solution_PROMPT\\attribute.availability.json",
+          "entries": 10,
+          "mapped_entries": 1
+        },
+        {
+          "scope": "action.social",
+          "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\action.social.json",
+          "solution_file": "Solution\\Solution_PROMPT\\action.social.json",
+          "entries": 32,
+          "mapped_entries": 2
+        },
+        {
+          "scope": "value_chain.development",
+          "result_file": "Resultat\\Resultat_PROMPT\\veris-1.4.1_attack-19.1-enterprise_PROMPT\\value_chain.development.json",
+          "solution_file": "Solution\\Solution_PROMPT\\value_chain.development.json",
+          "entries": 0,
+          "mapped_entries": 0
+        }
+      ]
+    },
+    {
+      "method": "RAG",
+      "reference": "veris-1.4.1_attack-19.1-enterprise",
+      "result_dir": "Resultat\\Resultat_RAG\\veris-1.4.1_attack-19.1-enterprise_RAG",
+      "solution_dir": "Solution\\Solution_RAG",
+      "files": [
+        {
+          "scope": "action.hacking",
+          "result_file": "Resultat\\Resultat_RAG\\veris-1.4.1_attack-19.1-enterprise_RAG\\action.hacking.json",
+          "solution_file": "Solution\\Solution_RAG\\action.hacking.json",
+          "entries": 106,
+          "mapped_entries": 6
+        },
+        {
+          "scope": "action.malware",
+          "result_file": "Resultat\\Resultat_RAG\\veris-1.4.1_attack-19.1-enterprise_RAG\\action.malware.json",
+          "solution_file": "Solution\\Solution_RAG\\action.malware.json",
+          "entries": 100,
+          "mapped_entries": 5
+        },
+        {
+          "scope": "attribute.integrity",
+          "result_file": "Resultat\\Resultat_RAG\\veris-1.4.1_attack-19.1-enterprise_RAG\\attribute.integrity.json",
+          "solution_file": "Solution\\Solution_RAG\\attribute.integrity.json",
+          "entries": 24,
+          "mapped_entries": 2
+        },
+        {
+          "scope": "attribute.confidentiality",
+          "result_file": "Resultat\\Resultat_RAG\\veris-1.4.1_attack-19.1-enterprise_RAG\\attribute.confidentiality.json",
+          "solution_file": "Solution\\Solution_RAG\\attribute.confidentiality.json",
+          "entries": 3,
+          "mapped_entries": 0
+        },
+        {
+          "scope": "attribute.availability",
+          "result_file": "Resultat\\Resultat_RAG\\veris-1.4.1_attack-19.1-enterprise_RAG\\attribute.availability.json",
+          "solution_file": "Solution\\Solution_RAG\\attribute.availability.json",
+          "entries": 10,
+          "mapped_entries": 1
+        },
+        {
+          "scope": "action.social",
+          "result_file": "Resultat\\Resultat_RAG\\veris-1.4.1_attack-19.1-enterprise_RAG\\action.social.json",
+          "solution_file": "Solution\\Solution_RAG\\action.social.json",
+          "entries": 32,
+          "mapped_entries": 2
+        },
+        {
+          "scope": "value_chain.development",
+          "result_file": "Resultat\\Resultat_RAG\\veris-1.4.1_attack-19.1-enterprise_RAG\\value_chain.development.json",
+          "solution_file": "Solution\\Solution_RAG\\value_chain.development.json",
+          "entries": 0,
+          "mapped_entries": 0
+        }
+      ]
+    },
+    {
+      "method": "FINE_TUNE",
+      "reference": "veris-1.4.1_attack-19.1-enterprise",
+      "result_dir": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE",
+      "solution_dir": "Solution\\Solution_FINE_TUNE",
+      "files": [
+        {
+          "scope": "action.hacking",
+          "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\action.hacking.json",
+          "solution_file": "Solution\\Solution_FINE_TUNE\\action.hacking.json",
+          "entries": 106,
+          "mapped_entries": 105
+        },
+        {
+          "scope": "action.malware",
+          "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\action.malware.json",
+          "solution_file": "Solution\\Solution_FINE_TUNE\\action.malware.json",
+          "entries": 100,
+          "mapped_entries": 100
+        },
+        {
+          "scope": "attribute.integrity",
+          "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\attribute.integrity.json",
+          "solution_file": "Solution\\Solution_FINE_TUNE\\attribute.integrity.json",
+          "entries": 24,
+          "mapped_entries": 24
+        },
+        {
+          "scope": "attribute.confidentiality",
+          "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\attribute.confidentiality.json",
+          "solution_file": "Solution\\Solution_FINE_TUNE\\attribute.confidentiality.json",
+          "entries": 3,
+          "mapped_entries": 3
+        },
+        {
+          "scope": "attribute.availability",
+          "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\attribute.availability.json",
+          "solution_file": "Solution\\Solution_FINE_TUNE\\attribute.availability.json",
+          "entries": 10,
+          "mapped_entries": 10
+        },
+        {
+          "scope": "action.social",
+          "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\action.social.json",
+          "solution_file": "Solution\\Solution_FINE_TUNE\\action.social.json",
+          "entries": 32,
+          "mapped_entries": 30
+        },
+        {
+          "scope": "value_chain.development",
+          "result_file": "Resultat\\Resultat_FINE_TUNE\\veris-1.4.1_attack-19.1-enterprise_FINE_TUNE\\value_chain.development.json",
+          "solution_file": "Solution\\Solution_FINE_TUNE\\value_chain.development.json",
+          "entries": 0,
+          "mapped_entries": 0
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "all_files_exist": true,
+    "all_schema_valid": true
+  }
+}

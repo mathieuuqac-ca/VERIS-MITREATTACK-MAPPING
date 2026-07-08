@@ -1,0 +1,19 @@
+{
+  "experiment_name": "hf_finetuned_model_20",
+  "num_cases": 19,
+  "exact_match_count": 0,
+  "exact_match_rate": 0.0,
+  "micro": {
+    "tp": 0,
+    "fp": 95,
+    "fn": 7,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "macro_by_technique": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  }
+}
